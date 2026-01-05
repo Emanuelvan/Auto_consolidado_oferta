@@ -1,6 +1,7 @@
 {
   "name": "consolidado-auto-csv",
   "version": "0.0.0",
+  "homepage": "https://Emanuelvan.github.io/Auto_consolidado_oferta/",
   "private": true,
   "type": "module",
   "engines": {
@@ -9,7 +10,9 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "vue": "^3.5.25"
@@ -17,6 +20,7 @@
   "devDependencies": {
     "@vitejs/plugin-vue": "^6.0.2",
     "@vitejs/plugin-vue-jsx": "^5.1.2",
+    "gh-pages": "^6.3.0",
     "vite": "^7.2.4",
     "vite-plugin-vue-devtools": "^8.0.5"
   }
